@@ -310,8 +310,26 @@ footer{
         height: auto;
     }
 }
+.card-about{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+}
+.gauche-about{
+    
+    img{
+        width: 80%;
 
-     .mobile-sidebar {
+    }
+}
+.droit-about{
+    margin: auto;
+    span{
+        margin-left: 30px;
+    }
+}
+
+.mobile-sidebar {
         position: fixed;
         left: -1;
 
