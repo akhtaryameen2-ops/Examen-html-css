@@ -378,26 +378,23 @@ footer {
   .mobile-sidebar {
     position: fixed;
     left: -1;
-
+    line-height: 80px;
     width: 100vw;
     height: 100vh;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 1rem;
-
-    background-color: b;
     visibility: hidden;
-    transform: translateY(150px) translateX(50%);
+    transform: translateY(300px) translateX(-25px);
     transition: 250ms ease;
     transition-property: transform, visibility;
   }
 
   .mobile-sidebar.active {
     visibility: visible;
-    transform: translateY(150px) translateX(-25px);
+    transform: translateY(400px) translateX(-25px);
     background-color: rgb(28, 28, 70);
   }
 
