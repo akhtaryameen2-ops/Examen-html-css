@@ -309,6 +309,18 @@ footer{
            margin-bottom: 10px;
         }
     }
+    footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        color: rgba(255, 255, 255, 0.523);
+        ul{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    }
     .card{
         width: 90%;
     }
