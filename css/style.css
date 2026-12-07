@@ -245,9 +245,14 @@ header{
             padding: 10px;
             border-radius: 10px;
             height: 100px;
+            &:focus{
+                background:rgba(255, 255, 255, 0.301) ;
+                outline: rgb(109, 99, 196);
+            }
         }
         textarea::placeholder{
             color: rgba(255, 255, 255, 0.509);
+            
         }
         button{
             background: linear-gradient(to right, rgb(147, 147, 227),rgb(86, 76, 135));
