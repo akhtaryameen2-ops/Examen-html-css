@@ -215,15 +215,8 @@ header{
         margin: auto;
         display: flex;
         flex-direction: column;
-        .duo{
-            width: 108%;
-            display: flex;
-            gap :20px    
-        }
-        .email{
-            display: flex;
-            flex-direction: column;
-        }
+        
+        
         label{
             color: white;
         }
@@ -295,14 +288,22 @@ footer{
     }
 }
 .menu-burger {
-    position: absolute;
-    top: 48px;
-    left: 48px;
+    display: none;
     padding: 1rem;
     cursor: pointer;
     font-size: 50px;
 }
 @media (max-width:450px) {
+    
+    .contact{
+        form{
+            display: flex;
+            flex-direction: column;
+            input{
+                width: 100%;
+            }
+        }
+    }
     .bot-work{
         span{
            display: inline-block;
@@ -322,15 +323,19 @@ footer{
         }
     }
     .card{
-        width: 90%;
+        width: 100%;
     }
     .gauche-about{
-    
+        align-items: center;
+        margin-left: 50px;
+        
     img{
-        max-width: 100%;
+        width: 100%;
         height: auto;
+        margin: auto;
     }
 }
+
 .card-about{
     display: flex;
     flex-wrap: wrap;
@@ -349,8 +354,11 @@ footer{
         margin-left: 30px;
     }
 }
-
+.menu-burger{
+    display: block;
+}
 .mobile-sidebar {
+        
         position: fixed;
         left: -1;
 
