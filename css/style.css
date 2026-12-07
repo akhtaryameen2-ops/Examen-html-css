@@ -303,6 +303,15 @@ footer{
     font-size: 50px;
 }
 @media (max-width:450px) {
+    .bot-work{
+        span{
+           display: inline-block;
+           margin-bottom: 10px;
+        }
+    }
+    .card{
+        width: 90%;
+    }
     .gauche-about{
     
     img{
