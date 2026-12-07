@@ -24,14 +24,55 @@ header {
           color: black;
           transition: all 1s;
           font-weight: bold;
-          &:hover {
-            border-bottom: solid 1px purple;
-          }
+          
         }
       }
     }
   }
 }
+.rond{
+    background-color: rgba(255, 255, 255, 0.096);
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    position: absolute;
+    top: 5px;
+    left: 150px;
+    animation: monte 10s ease  infinite  ;
+}
+.rond2{
+    background-color: rgba(255, 255, 255, 0.096);
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    position: absolute;
+    top: 5px;
+    right: 150px;
+    animation: monte1 10s ease  infinite  ;
+}
+@keyframes monte {
+    0%{
+        transform: translateX(50px) translateY(20px);
+    }
+    50%{
+        transform: translateX(20px) translateY(40px);
+    }
+    100%{
+        transform: translateX(50px) translateY(20px);
+    }
+}
+@keyframes monte1 {
+    0%{
+        transform: translateX(50px) translateY(20px);
+    }
+    50%{
+        transform: translateX(20px) translateY(40px);
+    }
+    100%{
+        transform: translateX(50px) translateY(20px);
+    }
+}
+
 .logo {
   font-size: 30px;
   p {
@@ -46,7 +87,8 @@ header {
   }
 }
 .hero {
-  background: linear-gradient(
+    position: relative;
+    background: linear-gradient(
     to left top,
     rgb(219, 155, 219),
     rgb(135, 63, 183),
@@ -61,10 +103,11 @@ header {
     font-weight: lighter;
   }
   h1 {
-    max-width: 320px;
+    max-width: 500px;
     margin: auto;
     font-weight: bold;
     padding: 20px;
+    font-size: 50px;
   }
   p {
     max-width: 380px;
