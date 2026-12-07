@@ -34,8 +34,8 @@ header{
 }
 .logo{
     font-size: 30px;
-    a{
-        background: linear-gradient(to left ,rgb(219, 155, 219),rgb(135, 63, 183),rgb(124, 111, 200));
+    p{
+    background: linear-gradient(to left ,rgb(219, 155, 219),rgb(135, 63, 183),rgb(124, 111, 200));
     color: transparent;
     background-clip: text;
     
