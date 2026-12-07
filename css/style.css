@@ -46,9 +46,29 @@ header {
     height: 50px;
     border-radius: 50px;
     position: absolute;
-    top: 5px;
-    right: 150px;
-    animation: monte1 10s ease  infinite  ;
+    top: 40px;
+    right: 500px;
+    animation: monte1 15s ease  infinite  ;
+}
+.rond3{
+     background-color: rgba(255, 255, 255, 0.096);
+    width: 150px;
+    height: 150px;
+    border-radius: 150px;
+    position: absolute;
+    bottom: 40px;
+    right: 300px;
+    animation: monte2 15s ease  infinite  ;
+}
+.rond4{
+     background-color: rgba(255, 255, 255, 0.096);
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    position: absolute;
+    top: 40px;
+    right: 500px;
+    animation: monte3 15s ease  infinite  ;
 }
 @keyframes monte {
     0%{
@@ -63,13 +83,35 @@ header {
 }
 @keyframes monte1 {
     0%{
-        transform: translateX(50px) translateY(20px);
+        transform: translateX(0px) translateY(0px);
     }
     50%{
-        transform: translateX(20px) translateY(40px);
+        transform: translateX(50px) translateY(20px);
     }
     100%{
+        transform: translateX(0px) translateY(0px);
+    }
+}
+@keyframes monte2 {
+    0%{
+        transform: translateX(0px) translateY(0px);
+    }
+    50%{
         transform: translateX(50px) translateY(20px);
+    }
+    100%{
+        transform: translateX(0px) translateY(0px);
+    }
+}
+@keyframes monte3 {
+    0%{
+        transform: translateX(0px) translateY(0px);
+    }
+    50%{
+        transform: translateX(50px) translateY(20px);
+    }
+    100%{
+        transform: translateX(0px) translateY(0px);
     }
 }
 
